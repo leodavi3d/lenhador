@@ -79,9 +79,10 @@ A correspondência entre os conteúdos das aulas e o que foi efetivamente implem
 
 ## Publicação
 
-- **Código-fonte:** neste repositório.
-- **Versão Windows:** prevista para publicação em *GitHub Releases* após validação da build.
-- **Versão jogável no navegador:** será disponibilizada após adaptação e teste da build Web.
+- **Jogar online:** https://leodavi3d.github.io/lenhador/
+- **Download Windows v1.0.0:** https://github.com/leodavi3d/lenhador/releases/tag/v1.0.0
+- **Código-fonte:** https://github.com/leodavi3d/lenhador
+- **Portfólio:** https://leodavi3d.github.io/jogos/lenhador.html
 
 ## Créditos e uso dos materiais
 
