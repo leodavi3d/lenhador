@@ -5,6 +5,10 @@
 **Autor:** [@leodavi3d](https://github.com/leodavi3d)
 **Versão:** 1.0.0
 
+## Gameplay
+
+![Gameplay do Lenhador](docs/gameplay.gif)
+
 ## Sobre o jogo
 
 Em **Lenhador**, o jogador percorre uma floresta em busca de **quatro toras de madeira**. O objetivo é coletar todas as lenhas sem ser detectado pela criatura que patrulha o cenário. Há também um machado que pode ser coletado como objeto simples, sem sistema de inventário.
