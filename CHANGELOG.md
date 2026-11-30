@@ -6,7 +6,15 @@ O projeto utiliza versionamento semântico no formato `MAJOR.MINOR.PATCH`.
 
 ## [Unreleased]
 
-- Nenhuma alteração registrada após a versão inicial.
+### Adicionado
+- Suporte à execução Web com Pygbag 0.9.3.
+- Loop assíncrono utilizando asyncio.
+- Conversão do efeito sonoro para OGG.
+- Build HTML5/WebAssembly para GitHub Pages.
+- Arquivos de publicação organizados em docs/.
+
+### Testes
+- Versão Web aprovada em 10 testes funcionais.
 
 ## [1.0.0] - 2026-11-30
 
